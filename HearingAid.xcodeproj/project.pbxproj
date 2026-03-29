@@ -1,0 +1,332 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5AE69ABDC282A8B09DE6C44E /* TranscriptRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = E34B761F5D2C3CEC44D6CBA6 /* TranscriptRecord.swift */; };
+		94EB92CF160387E722CAD972 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 771DD2650BD591D22DFF9FC8 /* SpeechService.swift */; };
+		94FA1DD5CD592AB7401F2CD2 /* AudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80B8C9D30A707F5BC3125CFF /* AudioService.swift */; };
+		A68B703520258B8ACD799DBA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2810C7395A5AC556FECA010 /* ContentView.swift */; };
+		A6C6A6F5176E78B3F9BF220C /* RecordListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18877EAF4BFEF0C5CC90290D /* RecordListView.swift */; };
+		AF4354F5AAFC0728D0084411 /* HearingAidApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDEA9920EF1C68229ACC529E /* HearingAidApp.swift */; };
+		D1FB3A55A3974F32A71D68A0 /* RecordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9487B72A2E34FE0972A56245 /* RecordDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		18877EAF4BFEF0C5CC90290D /* RecordListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordListView.swift; sourceTree = "<group>"; };
+		771DD2650BD591D22DFF9FC8 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		80B8C9D30A707F5BC3125CFF /* AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioService.swift; sourceTree = "<group>"; };
+		9487B72A2E34FE0972A56245 /* RecordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordDetailView.swift; sourceTree = "<group>"; };
+		A2810C7395A5AC556FECA010 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BE166A67CAC1591E1D32D826 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CCD9D1A797E11756D7D12483 /* HearingAid.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HearingAid.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDEA9920EF1C68229ACC529E /* HearingAidApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearingAidApp.swift; sourceTree = "<group>"; };
+		E34B761F5D2C3CEC44D6CBA6 /* TranscriptRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptRecord.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00F22895374ECD1F6FA713F7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E34B761F5D2C3CEC44D6CBA6 /* TranscriptRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		087E34AA10B96B41B68621AA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9487B72A2E34FE0972A56245 /* RecordDetailView.swift */,
+				18877EAF4BFEF0C5CC90290D /* RecordListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		24B26E9525CB99A9F93A3890 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CCD9D1A797E11756D7D12483 /* HearingAid.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D29D9C5723083E2D63A38837 /* HearingAid */ = {
+			isa = PBXGroup;
+			children = (
+				A2810C7395A5AC556FECA010 /* ContentView.swift */,
+				DDEA9920EF1C68229ACC529E /* HearingAidApp.swift */,
+				BE166A67CAC1591E1D32D826 /* Info.plist */,
+				00F22895374ECD1F6FA713F7 /* Models */,
+				E90D81E9F189A054F57B2DFA /* Services */,
+				087E34AA10B96B41B68621AA /* Views */,
+			);
+			path = HearingAid;
+			sourceTree = "<group>";
+		};
+		DBFA16C1FCBEF229689F69EE = {
+			isa = PBXGroup;
+			children = (
+				D29D9C5723083E2D63A38837 /* HearingAid */,
+				24B26E9525CB99A9F93A3890 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E90D81E9F189A054F57B2DFA /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				80B8C9D30A707F5BC3125CFF /* AudioService.swift */,
+				771DD2650BD591D22DFF9FC8 /* SpeechService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		81E5A80864BC0269E223DEC7 /* HearingAid */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBEC9FE3C85749B7396E6C22 /* Build configuration list for PBXNativeTarget "HearingAid" */;
+			buildPhases = (
+				023D16B55CA4828E75481168 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HearingAid;
+			packageProductDependencies = (
+			);
+			productName = HearingAid;
+			productReference = CCD9D1A797E11756D7D12483 /* HearingAid.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		72D5405807B9AFA55F4A965A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 235719A9207011B43A9E7B77 /* Build configuration list for PBXProject "HearingAid" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DBFA16C1FCBEF229689F69EE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 24B26E9525CB99A9F93A3890 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				81E5A80864BC0269E223DEC7 /* HearingAid */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		023D16B55CA4828E75481168 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94FA1DD5CD592AB7401F2CD2 /* AudioService.swift in Sources */,
+				A68B703520258B8ACD799DBA /* ContentView.swift in Sources */,
+				AF4354F5AAFC0728D0084411 /* HearingAidApp.swift in Sources */,
+				D1FB3A55A3974F32A71D68A0 /* RecordDetailView.swift in Sources */,
+				A6C6A6F5176E78B3F9BF220C /* RecordListView.swift in Sources */,
+				94EB92CF160387E722CAD972 /* SpeechService.swift in Sources */,
+				5AE69ABDC282A8B09DE6C44E /* TranscriptRecord.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4918B066CFA3EA1205FB7322 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6BBED348D5112DA23902DDCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		75EE399C2FFFE9BE5B82EF43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = XUXC8GL9C8;
+				INFOPLIST_FILE = HearingAid/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jftsai.HearingAid;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D428DF5831839F50DB4843E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = XUXC8GL9C8;
+				INFOPLIST_FILE = HearingAid/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jftsai.HearingAid;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		235719A9207011B43A9E7B77 /* Build configuration list for PBXProject "HearingAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BBED348D5112DA23902DDCB /* Debug */,
+				4918B066CFA3EA1205FB7322 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BBEC9FE3C85749B7396E6C22 /* Build configuration list for PBXNativeTarget "HearingAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D428DF5831839F50DB4843E3 /* Debug */,
+				75EE399C2FFFE9BE5B82EF43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 72D5405807B9AFA55F4A965A /* Project object */;
+}
